@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rizon Team</title>
+    <meta
+      name="description"
+      content="Engineering the future through Software, Robotics, and IoT"
+    />
+    <meta name="theme-color" content="#59C64A" />
+    <link rel="icon" type="image/png" href="/src/assets/logo.png" />
+    <link rel="canonical" href="https://rizonteam.com" />
+    <meta property="og:title" content="Rizon Team" />
+    <meta
+      property="og:description"
+      content="Engineering the future through Software, Robotics, and IoT"
+    />
+    <meta property="og:image" content="/src/assets/logo.png" />
+    <meta property="og:url" content="https://rizonteam.com" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rizon Team" />
+    <meta
+      name="twitter:description"
+      content="Engineering the future through Software, Robotics, and IoT"
+    />
+    <meta name="twitter:image" content="/src/assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        background-color: #0b0b0b;
+        color: #ffffff;
+        margin: 0;
+        padding: 0;
+      }
+      html[data-theme="light"],
+      html[data-theme="light"] body {
+        background-color: #f4f7fb;
+        color: #1a1a1a;
+      }
+    </style>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("rizon_theme") || "dark";
+          var l = localStorage.getItem("rizon_lang") || "en";
+          document.documentElement.setAttribute("data-theme", t);
+          document.documentElement.lang = l;
+          document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header id="navbar" class="navbar">
+      <div class="container navbar-content">
+        <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="#" class="brand desktop-brand">
+          <img src="/src/assets/logo.png" alt="Logo" class="brand-logo" />
+          <span class="brand-text"
+            ><span class="text-primary">Rizon</span>
+            <span class="text-text">Team</span></span
+          >
+        </a>
+        <nav class="nav-links">
+          <div class="sidebar-brand">
+            <img src="/src/assets/logo.png" alt="Logo" class="brand-logo" />
+            <span class="brand-text"
+              ><span class="text-primary">Rizon</span>
+              <span class="text-text">Team</span></span
+            >
+          </div>
+          <a href="#about" data-i18n="nav_about"></a>
+          <a href="#projects" data-i18n="nav_projects"></a>
+          <a href="#events" data-i18n="nav_events"></a>
+        </nav>
+        <div class="controls">
+          <button
+            id="theme-toggle"
+            class="icon-btn theme-btn"
+            aria-label="Toggle Theme"
+          >
+            <svg
+              class="sun-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg
+              class="moon-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button id="lang-toggle" class="icon-btn lang-btn">AR</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <canvas id="interactive-grid"></canvas>
+        <div class="hero-content container reveal">
+          <h1 class="hero-title">
+            <span class="text-primary">Rizon</span>
+            <span class="text-text">Team</span>
+          </h1>
+          <div class="typewriter-container">
+            <span id="typewriter"></span><span class="cursor">|</span>
+          </div>
+          <p class="hero-desc" data-i18n="hero_desc"></p>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-val" data-i18n="stat_projects_val"></span
+              ><span class="stat-lbl" data-i18n="stat_projects_lbl"></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val" data-i18n="stat_events_val"></span
+              ><span class="stat-lbl" data-i18n="stat_events_lbl"></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val" data-i18n="stat_members_val"></span
+              ><span class="stat-lbl" data-i18n="stat_members_lbl"></span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              href="#projects"
+              class="btn-primary"
+              data-i18n="btn_projects"
+            ></a>
+            <a
+              href="/assets/files/pdf.pdf"
+              download
+              class="btn-secondary"
+              data-i18n="btn_download"
+            ></a>
+          </div>
+
+          <div
+            id="hero-social-container"
+            class="social-links-inline mt-4"
+          ></div>
+        </div>
+        <div class="scroll-indicator">
+          <span class="mouse"><span class="wheel"></span></span>
+        </div>
+      </section>
+
+      <section id="about" class="section section-alt">
+        <div class="container reveal">
+          <div class="section-header">
+            <h2 data-i18n="about_title"></h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-card glass-panel">
+              <h3 data-i18n="mission_title"></h3>
+              <p data-i18n="mission_desc"></p>
+            </div>
+            <div class="about-card glass-panel">
+              <h3 data-i18n="vision_title"></h3>
+              <p data-i18n="vision_desc"></p>
+            </div>
+            <div class="about-card col-span-2 glass-panel">
+              <h3 data-i18n="history_title"></h3>
+              <p data-i18n="history_desc"></p>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span
+                    class="timeline-date"
+                    data-i18n="timeline_1_date"
+                  ></span>
+                  <p data-i18n="timeline_1_desc"></p>
+                </div>
+                <div class="timeline-item">
+                  <span
+                    class="timeline-date"
+                    data-i18n="timeline_2_date"
+                  ></span>
+                  <p data-i18n="timeline_2_desc"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container reveal">
+          <div class="section-header">
+            <h2 data-i18n="projects_title"></h2>
+            <p data-i18n="projects_subtitle"></p>
+          </div>
+          <div class="slider-container">
+            <button class="slider-arrow prev" aria-label="Previous"></button>
+            <div class="slider-wrapper" id="projects-slider">
+              <div class="slider-track" id="projects-track"></div>
+            </div>
+            <button class="slider-arrow next" aria-label="Next"></button>
+          </div>
+          <div class="slider-dots" id="projects-dots"></div>
+        </div>
+      </section>
+
+      <section id="events" class="section section-alt">
+        <div class="container reveal">
+          <div class="section-header">
+            <h2 data-i18n="events_title"></h2>
+            <p data-i18n="events_subtitle"></p>
+          </div>
+          <div class="slider-container">
+            <button class="slider-arrow prev" aria-label="Previous"></button>
+            <div class="slider-wrapper" id="events-slider">
+              <div class="slider-track" id="events-track"></div>
+            </div>
+            <button class="slider-arrow next" aria-label="Next"></button>
+          </div>
+          <div class="slider-dots" id="events-dots"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-col brand-col">
+          <a href="#" class="brand mb-3">
+            <img src="/src/assets/logo.png" alt="Logo" class="brand-logo" />
+            <span class="brand-text text-xl"
+              ><span class="text-primary">Rizon</span>
+              <span class="text-text">Team</span></span
+            >
+          </a>
+          <p data-i18n="who_we_are_desc" class="text-sm text-muted"></p>
+        </div>
+        <div class="footer-col links-col">
+          <h4
+            data-i18n="quick_links_title"
+            class="text-primary text-sm uppercase mb-3"
+          ></h4>
+          <div class="footer-links">
+            <a href="#about" data-i18n="nav_about"></a>
+            <a href="#projects" data-i18n="nav_projects"></a>
+            <a href="#events" data-i18n="nav_events"></a>
+          </div>
+        </div>
+        <div class="footer-col events-col">
+          <h4
+            data-i18n="latest_events_title"
+            class="text-primary text-sm uppercase mb-3"
+          ></h4>
+          <div class="footer-links">
+            <span class="text-muted text-sm" data-i18n="event_type_1"></span>
+            <span class="text-muted text-sm" data-i18n="event_type_2"></span>
+            <span class="text-muted text-sm" data-i18n="event_type_3"></span>
+          </div>
+        </div>
+        <div class="footer-col sponsors-col">
+          <h4
+            data-i18n="sponsors_title"
+            class="text-primary text-sm uppercase mb-3"
+          ></h4>
+          <div class="footer-links sponsors-list" id="sponsors-container"></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-social mb-3" id="footer-social-container"></div>
+        <p data-i18n="footer_rights"></p>
+      </div>
+    </footer>
+
+    <button
+      id="scroll-to-top"
+      class="scroll-top-btn"
+      aria-label="Scroll to top"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "p1",
+    "title": "Smart Campus Enterprise Architecture",
+    "description": "An enterprise-grade platform engineered specifically for handling comprehensive student resources real-time campus analytics and fully automated administrative tasks Designed from the ground up using microservices to ensure flawless continuous uptime during extreme high-load university registration periods",
+    "image": "/src/assets/logo.png",
+    "tech": [
+      "Node.js",
+      "React",
+      "PostgreSQL",
+      "Docker",
+      "Redis"
+    ],
+    "status": "Deployed"
+  },
+  {
+    "id": "p2",
+    "title": "Autonomous Drone Navigation Core",
+    "description": "Sophisticated embedded flight controller software meticulously optimized for rapid terrain mapping and scanning algorithms Integrates real-time computer vision processing directly on the edge to reliably detect anomalies in agricultural fields and complex construction sites",
+    "image": "/src/assets/logo.png",
+    "tech": [
+      "C++",
+      "ROS",
+      "Python",
+      "OpenCV",
+      "TensorRT"
+    ],
+    "status": "In Development"
+  },
+  {
+    "id": "p3",
+    "title": "Distributed IoT Energy Grid Network",
+    "description": "A robust distributed system network continuously tracking and strictly optimizing electricity consumption metrics across multiple campus facilities Features a highly trained predictive AI model precisely engineered to automatically reduce massive energy waste during non-peak hours",
+    "image": "/src/assets/logo.png",
+    "tech": [
+      "Go",
+      "InfluxDB",
+      "Vue",
+      "TensorFlow",
+      "MQTT"
+    ],
+    "status": "Beta Phase"
+  }
+]

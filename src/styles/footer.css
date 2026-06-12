@@ -1,0 +1,125 @@
+.footer {
+  background: var(--bg-main);
+  border-top: 1px solid var(--border);
+  padding: 4rem 0 0;
+  font-size: 0.9rem;
+}
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+@media (min-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  }
+}
+@media (min-width: 1024px) {
+  .footer-content {
+    grid-template-columns: 2fr 1fr 1.5fr 1.5fr;
+  }
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.sponsors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.sponsor-link {
+  color: var(--text-sec);
+  font-weight: 500;
+  font-size: 0.85rem;
+  transition: var(--transition);
+  display: block;
+}
+.sponsor-link:hover {
+  color: var(--primary);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.footer-links a,
+.footer-links span {
+  color: var(--text-sec);
+  font-weight: 500;
+  display: block;
+  font-size: 0.85rem;
+}
+.footer-links a:hover {
+  color: var(--primary);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer-social {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 2.5rem 0 0;
+  }
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .brand-col {
+    grid-column: span 2;
+  }
+  .sponsors-col {
+    grid-column: span 2;
+  }
+
+  .footer-col h4,
+  .footer-links a,
+  .footer-links span,
+  .sponsor-link,
+  .footer-col p {
+    color: var(--muted) !important;
+    font-size: 0.65rem !important;
+  }
+  .brand-text.text-xl {
+    font-size: 0.9rem !important;
+    color: var(--muted) !important;
+  }
+  .brand-text.text-xl .text-primary {
+    color: var(--muted) !important;
+  }
+  .footer-col h4 {
+    margin-bottom: 0.4rem;
+  }
+  .footer-links {
+    gap: 0.4rem;
+  }
+  .sponsors-list {
+    gap: 0.4rem;
+  }
+  .footer-bottom {
+    font-size: 0.65rem;
+    padding: 1rem;
+  }
+  .footer-social {
+    gap: 0.3rem;
+  }
+}

@@ -1,0 +1,121 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+}
+
+.section {
+  padding: 6rem 0;
+  position: relative;
+  z-index: 10;
+}
+.section-alt {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.section-header h2 {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+.section-header p {
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--text-sec);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+@media (min-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .col-span-2 {
+    grid-column: span 2;
+  }
+}
+.about-card {
+  padding: 2.5rem;
+}
+.about-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.timeline {
+  margin-top: 2rem;
+  border-inline-start: 2px solid var(--primary);
+  padding-inline-start: 1.5rem;
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: -1.95rem;
+  top: 0;
+  width: 12px;
+  height: 12px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+.timeline-date {
+  font-weight: 700;
+  color: var(--primary);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 0;
+  }
+  .section-header {
+    margin-bottom: 2rem;
+  }
+  .section-header h2 {
+    font-size: 1.7rem;
+  }
+  .section-header p {
+    font-size: 0.85rem;
+    padding: 0 5px;
+  }
+  .about-card {
+    padding: 1.25rem;
+  }
+  .about-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+  }
+  .timeline {
+    margin-top: 1.5rem;
+    padding-inline-start: 1rem;
+  }
+  .timeline-item {
+    margin-bottom: 1.5rem;
+  }
+  .timeline-item::before {
+    inset-inline-start: -1.45rem;
+    width: 10px;
+    height: 10px;
+  }
+}

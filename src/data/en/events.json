@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e1",
+    "title": "DevOps & Cloud Architecture Symposium 2026",
+    "description": "A highly comprehensive deep dive into continuous integration and continuous deployment pipelines Docker containerization strategies and advanced Kubernetes cluster management Senior industry experts will practically demonstrate how to scale modern applications effectively and deploy absolutely zero-downtime updates directly in secure production environments",
+    "date": "March 15 2026",
+    "location": "Main IT Auditorium",
+    "category": "Symposium",
+    "image": "/src/assets/logo.png"
+  },
+  {
+    "id": "e2",
+    "title": "Advanced Connected Hardware Hackathon",
+    "description": "An intensely grueling 48-hour competitive challenge where brilliant student engineering teams directly compete to build fully functional connected hardware prototypes entirely from scratch Specialized focus areas include smart home automation architectures responsive environmental sensors and sophisticated wearable medical devices",
+    "date": "May 10 2026",
+    "location": "Hardware Innovation Lab",
+    "category": "Hackathon",
+    "image": "/src/assets/logo.png"
+  }
+]

@@ -1,0 +1,73 @@
+.social-links-inline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+}
+.glass-btn {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+  color: var(--text);
+}
+.social-btn {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  padding: 0 15px;
+  width: 50px;
+  overflow: hidden;
+  transition: all var(--transition);
+}
+.social-btn .icon-wrap {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.social-btn .icon-wrap svg {
+  width: 100%;
+  height: 100%;
+}
+.social-btn .label-wrap {
+  opacity: 0;
+  white-space: nowrap;
+  margin-inline-start: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity var(--transition);
+}
+.social-btn:hover {
+  width: 120px;
+  background: var(--bg-hover);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.social-btn:hover .label-wrap {
+  opacity: 1;
+}
+
+.social-btn-small {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+  transition: var(--transition);
+  margin-right: 0.5rem;
+}
+.social-btn-small svg {
+  width: 16px;
+  height: 16px;
+}
+.social-btn-small .label-wrap {
+  display: none;
+}
+.social-btn-small:hover {
+  background: var(--primary);
+  color: #0b0b0b;
+  border-color: var(--primary);
+}
