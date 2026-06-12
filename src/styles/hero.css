@@ -59,6 +59,7 @@
   margin: 0 auto 2rem;
   line-height: 1.8;
   color: var(--text-sec);
+  text-align: center;
 }
 
 .hero-stats {
@@ -93,7 +94,7 @@
 
 .scroll-indicator {
   position: absolute;
-  bottom: 20px;
+  bottom: 30px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 2;
@@ -133,32 +134,33 @@
     padding-top: 60px;
   }
   .hero-content {
-    padding-bottom: 40px;
+    padding-bottom: 60px;
     margin-top: 10px;
   }
   .hero-title {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
   .typewriter-container {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     height: 1.5rem;
     margin-bottom: 1rem;
   }
   .hero-desc {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     padding: 0 10px;
     margin-bottom: 1.5rem;
-    line-height: 1.5;
+    line-height: 1.6;
+    text-align: center;
   }
   .hero-stats {
     gap: 1.2rem;
     margin-bottom: 2rem;
   }
   .stat-val {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
   }
   .stat-lbl {
-    font-size: 0.65rem;
+    font-size: 0.6rem;
     margin-top: 0.3rem;
   }
   .hero-actions {
@@ -169,8 +171,11 @@
   }
   .hero-actions .btn-primary,
   .hero-actions .btn-secondary {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     padding: 0.7rem 1.2rem;
     min-width: 100%;
+  }
+  .scroll-indicator {
+    bottom: 20px;
   }
 }

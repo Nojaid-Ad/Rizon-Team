@@ -32,7 +32,9 @@ export class EventController {
       const slide = createElement("div", "slider-slide");
       slide.innerHTML = `
         <div class="event-card">
-          <img src="${event.image}" alt="${event.title}" class="event-img">
+          <img src="${event.image}" alt="${
+        event.title
+      }" class="event-img" loading="lazy">
           <span class="event-category">${event.category}</span>
           <div class="card-overlay">
             <h3>${event.title}</h3>

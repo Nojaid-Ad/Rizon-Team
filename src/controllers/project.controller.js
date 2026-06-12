@@ -34,7 +34,7 @@ export class ProjectController {
         <div class="project-card">
           <img src="${project.image}" alt="${
         project.title
-      }" class="project-img">
+      }" class="project-img" loading="lazy">
           <span class="project-status">${project.status}</span>
           <div class="card-overlay">
             <h3>${project.title}</h3>

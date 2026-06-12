@@ -42,7 +42,7 @@ export class LanguageController {
     });
 
     if (this.sponsorsContainer && t["sponsors_list"]) {
-      const sponsors = t["sponsors_list"].split(",");
+      const sponsors = t["sponsors_list"].split(/[,،]/);
       this.sponsorsContainer.innerHTML = sponsors
         .map((s) => `<a href="#" class="sponsor-link">${s.trim()}</a>`)
         .join("");

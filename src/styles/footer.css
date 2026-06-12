@@ -77,15 +77,16 @@
 
 @media (max-width: 768px) {
   .footer {
-    padding: 2.5rem 0 0;
+    padding: 2rem 0 0;
   }
   .footer-content {
     grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    margin-bottom: 1.5rem;
+    gap: 1rem;
+    margin-bottom: 1rem;
   }
   .brand-col {
     grid-column: span 2;
+    margin-bottom: 0.5rem;
   }
   .sponsors-col {
     grid-column: span 2;
@@ -100,7 +101,7 @@
     font-size: 0.65rem !important;
   }
   .brand-text.text-xl {
-    font-size: 0.9rem !important;
+    font-size: 0.85rem !important;
     color: var(--muted) !important;
   }
   .brand-text.text-xl .text-primary {
@@ -116,10 +117,11 @@
     gap: 0.4rem;
   }
   .footer-bottom {
-    font-size: 0.65rem;
+    font-size: 0.6rem;
     padding: 1rem;
   }
   .footer-social {
     gap: 0.3rem;
+    margin-bottom: 0.8rem;
   }
 }

@@ -5,7 +5,6 @@ import "./styles/layout.css";
 import "./styles/navbar.css";
 import "./styles/hero.css";
 import "./styles/projects.css";
-import "./styles/events.css";
 import "./styles/contact.css";
 import "./styles/footer.css";
 import "./styles/scroll-to-top.css";
@@ -24,6 +23,11 @@ import { Typewriter } from "./effects/typewriter.js";
 import ScrollToTopEffect from "./effects/scroll-to-top.js";
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Prevent browser from auto-scrolling to hash on reload which causes focus issues
+  if (window.location.hash) {
+    setTimeout(() => window.scrollTo(0, 0), 1);
+  }
+
   new ThemeController();
   new NavbarController();
 

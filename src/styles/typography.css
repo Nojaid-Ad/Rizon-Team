@@ -23,7 +23,8 @@ h6 {
 
 p {
   color: var(--text-sec);
-  line-height: 1.7;
+  line-height: 1.8;
+  text-align: justify;
 }
 
 .text-primary {
@@ -67,34 +68,35 @@ p {
 .text-muted {
   color: var(--muted);
 }
-.text-center {
+.text-center,
+.text-center p {
   text-align: center;
 }
 
 @media (max-width: 768px) {
   h1 {
-    font-size: 1.6rem;
-  }
-  h2 {
     font-size: 1.4rem;
   }
+  h2 {
+    font-size: 1.2rem;
+  }
   h3 {
-    font-size: 1.1rem;
+    font-size: 1rem;
   }
   h4 {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
   }
   h5 {
-    font-size: 0.85rem;
+    font-size: 0.8rem;
   }
   p {
-    font-size: 0.8rem;
-    line-height: 1.5;
+    font-size: 0.75rem;
+    line-height: 1.6;
   }
   .text-xl {
-    font-size: 1.05rem;
+    font-size: 0.95rem;
   }
   .text-sm {
-    font-size: 0.7rem;
+    font-size: 0.65rem;
   }
 }
