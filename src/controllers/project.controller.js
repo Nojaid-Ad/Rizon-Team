@@ -5,6 +5,8 @@ import arProjects from "../data/ar/projects.json";
 import enTranslations from "../data/en/translations.json";
 import arTranslations from "../data/ar/translations.json";
 
+const resolveAsset = (path) => `${import.meta.env.BASE_URL}${path}`.replace(/\/+/g, "/");
+
 export class ProjectController {
   constructor() {
     this.wrapper = $("#projects-slider");
@@ -32,19 +34,18 @@ export class ProjectController {
       const slide = createElement("div", "slider-slide");
       slide.innerHTML = `
         <div class="project-card">
-          <img src="${project.image}" alt="${
-        project.title
-      }" class="project-img" loading="lazy">
+          <img src="${resolveAsset(project.image)}" alt="${project.title}" class="project-img" loading="lazy">
           <span class="project-status">${project.status}</span>
           <div class="card-overlay">
             <h3>${project.title}</h3>
-            <a href="${project.link || "#"}" class="btn-details">${
-        t.btn_details
-      } &rarr;</a>
+            <a href="${project.link || "#"}" class="btn-details">
+              ${t.btn_details}
+            </a>
           </div>
         </div>
       `;
       this.track.appendChild(slide);
+
 
       const dot = createElement("button", "slider-dot");
       dot.setAttribute("aria-label", `Slide ${index + 1}`);

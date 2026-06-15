@@ -1,26 +1,29 @@
 [
   {
     "id": "e1",
-    "title": "ملتقى هندسة العمليات ومعمارية السحابة 2026",
-    "date": "15 مارس 2026",
-    "location": "القاعة الرئيسية لتقنية المعلومات",
-    "category": "مؤتمر",
-    "image": "/src/assets/logo.png"
+    "title": "ورشة عمل في كلية تقنية المعلومات",
+    "date": "2025-12-29",
+    "location": "كلية تقنية المعلومات - الجميل",
+    "category": "ورشة عمل",
+    "image": "assets/events/1.png",
+    "link": "https://www.facebook.com/share/1dyNHfMNL9/?mibextid=wwXIfr"
   },
   {
     "id": "e2",
-    "title": "هاكاثون العتاد الصلب المتصل المتقدم",
-    "date": "10 مايو 2026",
-    "location": "معمل ابتكار الأجهزة",
-    "category": "هاكاثون",
-    "image": "/src/assets/logo.png"
+    "title": "اليوم الوطني لتقنية المعلومات في كلية هندسة صبراتة",
+    "date": "2026-6-1",
+    "location": "كلية هندسة صبراتة",
+    "category": "معرض",
+    "image": "assets/events/2.png",
+    "link": "https://www.facebook.com/share/1dyNHfMNL9/?mibextid=wwXIfr"
   },
   {
     "id": "e3",
-    "title": "معرض الذكاء الاصطناعي وتعلم الآلة",
-    "date": "22 نوفمبر 2026",
-    "location": "قاعة جامعة صبراتة",
-    "category": "معرض",
-    "image": "/src/assets/logo.png"
+    "title": "ملتقى الشباب والتقنية 2026",
+    "date": "2026-6-6",
+    "location": "بيت الشباب الجميل",
+    "category": "ملتقى",
+    "image": "assets/events/3.png",
+    "link": "https://www.facebook.com/share/1dyNHfMNL9/?mibextid=wwXIfr"
   }
 ]

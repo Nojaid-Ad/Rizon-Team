@@ -38,13 +38,12 @@ export class LanguageController {
     const t = this.translations[lang];
     $$("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
-      if (t[key] && key !== "sponsors_list") el.textContent = t[key];
+      if (t[key] && key !== "sponsors") el.textContent = t[key];
     });
 
-    if (this.sponsorsContainer && t["sponsors_list"]) {
-      const sponsors = t["sponsors_list"].split(/[,،]/);
-      this.sponsorsContainer.innerHTML = sponsors
-        .map((s) => `<a href="#" class="sponsor-link">${s.trim()}</a>`)
+    if (this.sponsorsContainer && Array.isArray(t["sponsors"])) {
+      this.sponsorsContainer.innerHTML = t["sponsors"]
+        .map((s) => `<a href="${s.url}" target="_blank" rel="noopener noreferrer" class="sponsor-link">${s.name}</a>`)
         .join("");
     }
 

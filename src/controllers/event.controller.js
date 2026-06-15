@@ -5,6 +5,8 @@ import arEvents from "../data/ar/events.json";
 import enTranslations from "../data/en/translations.json";
 import arTranslations from "../data/ar/translations.json";
 
+const resolveAsset = (path) => `${import.meta.env.BASE_URL}${path}`.replace(/\/+/g, "/");
+
 export class EventController {
   constructor() {
     this.wrapper = $("#events-slider");
@@ -32,25 +34,21 @@ export class EventController {
       const slide = createElement("div", "slider-slide");
       slide.innerHTML = `
         <div class="event-card">
-          <img src="${event.image}" alt="${
-        event.title
-      }" class="event-img" loading="lazy">
+          <img src="${resolveAsset(event.image)}" alt="${event.title}" class="event-img" loading="lazy">
           <span class="event-category">${event.category}</span>
           <div class="card-overlay">
             <h3>${event.title}</h3>
             <div class="event-meta-wrapper">
-              <p class="event-meta">
+              <span class="event-meta">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                <span>${event.date}</span>
-              </p>
-              <p class="event-meta">
+                ${event.date}
+              </span>
+              <span class="event-meta">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                <span>${event.location}</span>
-              </p>
+                ${event.location}
+              </span>
             </div>
-            <a href="${event.link || "#"}" class="btn-details">${
-        t.btn_details
-      } &rarr;</a>
+            <a href="${event.link || "#"}" target="_blank" rel="noopener noreferrer" class="btn-details">${t.btn_details}</a>
           </div>
         </div>
       `;

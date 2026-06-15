@@ -15,10 +15,11 @@ export class InteractiveGrid {
     this.resize();
     window.addEventListener("resize", () => this.resize());
     window.addEventListener("mousemove", (e) => {
-      this.mouseX = e.clientX;
-      this.mouseY = e.clientY;
-      const cx = Math.floor(e.clientX / this.gridSize) * this.gridSize;
-      const cy = Math.floor(e.clientY / this.gridSize) * this.gridSize;
+      const rect = this.canvas.getBoundingClientRect();
+      this.mouseX = e.clientX - rect.left;
+      this.mouseY = e.clientY - rect.top;
+      const cx = Math.floor(this.mouseX / this.gridSize) * this.gridSize;
+      const cy = Math.floor(this.mouseY / this.gridSize) * this.gridSize;
 
       if (
         this.snakePath.length === 0 ||

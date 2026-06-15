@@ -1,26 +1,29 @@
 [
   {
     "id": "e1",
-    "title": "DevOps & Cloud Architecture Symposium 2026",
-    "date": "March 15 2026",
-    "location": "Main IT Auditorium",
-    "category": "Symposium",
-    "image": "/src/assets/logo.png"
+    "title": "Workshop at the Faculty of Information Technology",
+    "date": "2025-12-29",
+    "location": "Faculty of Information Technology - Al-Jamil",
+    "category": "Workshop",
+    "image": "assets/events/1.png",
+    "link": "https://www.facebook.com/share/1dyNHfMNL9/?mibextid=wwXIfr"
   },
   {
     "id": "e2",
-    "title": "Advanced Connected Hardware Hackathon",
-    "date": "May 10 2026",
-    "location": "Hardware Innovation Lab",
-    "category": "Hackathon",
-    "image": "/src/assets/logo.png"
+    "title": "National IT Day at Sabratha Engineering College",
+    "date": "2026-6-1",
+    "location": "Sabratha Engineering College",
+    "category": "Exhibition",
+    "image": "assets/events/2.png",
+    "link": "https://www.facebook.com/share/1dyNHfMNL9/?mibextid=wwXIfr"
   },
   {
     "id": "e3",
-    "title": "AI & Machine Learning Expo",
-    "date": "November 22 2026",
-    "location": "Sabratha University Hall",
-    "category": "Expo",
-    "image": "/src/assets/logo.png"
+    "title": "Youth & Technology Forum 2026",
+    "date": "2026-6-6",
+    "location": "Youth House Al-Jamil",
+    "category": "Forum",
+    "image": "assets/events/3.png",
+    "link": "https://www.facebook.com/share/1dyNHfMNL9/?mibextid=wwXIfr"
   }
 ]
